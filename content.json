@@ -1,0 +1,52 @@
+{
+  "brand": {
+    "name": "AURELIS MUSIC",
+    "tagline": "Music, rights and creative partnerships"
+  },
+  "home": {
+    "eyebrow": "Independent music company",
+    "title": "Sound with purpose.",
+    "intro": "We create, manage and license distinctive music for artists, brands, film and digital media.",
+    "primaryButton": "Explore our music",
+    "secondaryButton": "Licensing enquiries",
+    "statementTitle": "Built for long-term creative value",
+    "statementText": "Aurelis Music combines artistic care with clear, reliable business practice. We support releases, catalogue development and rights partnerships from first conversation to final delivery.",
+    "services": [
+      {"title": "Music", "text": "Selected releases, artist projects and original compositions."},
+      {"title": "Licensing", "text": "Straightforward music licensing for screen, campaigns and digital products."},
+      {"title": "Partnerships", "text": "Creative collaborations shaped around your brief, audience and timeline."}
+    ]
+  },
+  "music": {
+    "title": "Music",
+    "intro": "A curated catalogue spanning modern classical, electronic, ambient and contemporary instrumental work.",
+    "releases": [
+      {"artist": "Mara Vale", "title": "Northern Lines", "type": "Album · Modern Classical", "year": "2026"},
+      {"artist": "Aperture", "title": "Still Moving", "type": "EP · Ambient Electronic", "year": "2026"},
+      {"artist": "Jon Sera", "title": "Nocturne Assembly", "type": "Album · Contemporary Instrumental", "year": "2025"}
+    ],
+    "note": "Replace these sample releases with your own catalogue in content.json."
+  },
+  "about": {
+    "title": "About & Licensing",
+    "intro": "We are an independent music company focused on thoughtful repertoire, transparent rights management and dependable delivery.",
+    "aboutTitle": "About us",
+    "aboutText": "Our work sits between music creation and professional rights services. We partner with artists and clients who value quality, clarity and long-term relationships.",
+    "licensingTitle": "Licensing",
+    "licensingText": "Our catalogue is available for film, television, advertising, podcasts, games, online video and corporate media. Share your intended usage, territory, term and deadline, and we will respond with the appropriate clearance route.",
+    "process": ["Send a project brief", "We confirm rights and availability", "Receive a clear quote", "Licence and receive assets"]
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Tell us about your project, licensing request or partnership idea.",
+    "email": "hello@example.com",
+    "location": "London, United Kingdom",
+    "responseTime": "We normally reply within two business days.",
+    "formEndpoint": ""
+  },
+  "footer": {
+    "copyright": "Aurelis Music Ltd. All rights reserved.",
+    "companyNumber": "Company number 00000000",
+    "privacy": "Privacy"
+  }
+}
