@@ -10,7 +10,7 @@
     "primaryButton": "Explore our music",
     "secondaryButton": "Licensing enquiries",
     "statementTitle": "Built for long-term creative value",
-    "statementText": "Aurelis Music combines artistic care with clear, reliable business practice. We support releases, catalogue development and rights partnerships from first conversation to final delivery.",
+    "statementText": "Cosmic Crunk combines artistic care with clear, reliable business practice. We support releases, catalogue development and rights partnerships from first conversation to final delivery.",
     "services": [
       {"title": "Music", "text": "Selected releases, artist projects and original compositions."},
       {"title": "Licensing", "text": "Straightforward music licensing for screen, campaigns and digital products."},
@@ -45,7 +45,7 @@
     "formEndpoint": ""
   },
   "footer": {
-    "copyright": "Aurelis Music Ltd. All rights reserved.",
+    "copyright": "Cosmic Crunk. All rights reserved.",
     "companyNumber": "Company number 00000000",
     "privacy": "Privacy"
   }
